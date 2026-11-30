@@ -152,7 +152,7 @@ Choose a range:
 
 **On Apple Watch** (watch face and Smart Stack):
 - **StepRings:** your rings (rectangular).
-- **Step Counter:** counts down or up (circular, rectangular and inline).
+- **Step Counter:** counts down or up (corner, circular, rectangular and inline). On faces with corner slots, such as Solar Graph and Wayfinder, it shows the count with a curved gauge.
 
 ### How do I make the Step Counter count up?
 It counts down by default. To change it:
