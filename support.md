@@ -184,6 +184,12 @@ It counts down by default. To change it:
 - Opening StepRings on your iPhone sends its total to your Watch.
 - The Watch never shows less than your iPhone's total for today.
 
+### How often does the complication update?
+- About every 15 minutes. watchOS sets that limit for complications from apps other than Apple's own, so it can't follow each step.
+- Each update uses your Watch's pedometer, so it's as current as the live counter would be, even before Apple Health catches up.
+- Within a day the number only goes up, on the complication, in the app and in the counter. It starts again from zero at midnight.
+- To watch every step, tap the complication to open the full-screen counter.
+
 ## The Step Counter on Apple Watch
 
 ### How do I open the full-screen counter?
@@ -196,7 +202,8 @@ It counts the same way as the complication:
 
 ### The count moves as I walk. Where does that come from?
 - While the full-screen counter is open, StepRings counts with your Watch's pedometer, so you don't wait for Apple Health.
-- It starts from your Apple Health total and never goes backwards while you watch.
+- It starts from the number the complication showed (or your Apple Health total, if that's higher) and never goes backwards.
+- When you close it, the complication continues from the number it reached.
 - The pedometer runs only while the counter is on screen.
 - It needs **Motion & Fitness** access:
   - StepRings asks the first time you open the counter.
