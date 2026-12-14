@@ -1,6 +1,6 @@
 # StepRings Privacy Policy
 
-**Effective date:** November 22, 2026
+**Effective date:** December 14, 2026
 
 StepRings shows your daily steps, and your Move, Exercise and Stand rings, on your iPhone and Apple Watch. This policy explains what happens to your information when you use it.
 
@@ -17,7 +17,14 @@ With your permission, StepRings **reads** these from Apple Health:
 - your step count (today, and your daily totals for History);
 - your Activity summary: Move, Exercise and Stand, with their goals.
 
-StepRings **never writes** to Apple Health and never changes your Health data. On Apple Watch, with your permission, it also reads the Watch's pedometer (Motion & Fitness) while the Step Counter screen is open, so the count updates as you walk.
+StepRings **never writes** to Apple Health and never changes your Health data.
+
+On Apple Watch, with your permission, StepRings also reads the Watch's pedometer (**Motion & Fitness**), only as a running step count for today:
+
+- while the Step Counter screen is open and the display is awake, so the count updates as you walk;
+- once each time a StepRings complication or widget on your watch face updates, so it stays close to your latest count.
+
+It reads no location and no other motion data. You can turn this off in the Watch's **Settings → Privacy & Security → Motion & Fitness**; StepRings then shows Apple Health's total instead.
 
 You choose what StepRings may read, and you can change that at any time: on iPhone, in **Settings → Health → Data Access & Devices → StepRings**; on Apple Watch, in **Settings → Health**.
 
@@ -25,7 +32,8 @@ You choose what StepRings may read, and you can change that at any time: on iPho
 
 To show your widgets, complications and History without asking Apple Health every time, StepRings keeps a small copy of recent values on your own iPhone and Apple Watch:
 
-- today's step total and Move, Exercise and Stand progress;
+- today's step total and Move, Exercise and Stand progress, and the highest step total shown today, so the count never goes backwards during the day;
+- on Apple Watch, one pedometer reading paired with your Apple Health total, used to keep the pedometer count in line with Apple Health;
 - your daily step totals (up to a year), which your iPhone passes to your Apple Watch for its History screen;
 - your settings, such as your goal, colors and design;
 - a short log of recent updates, used only to diagnose problems on the device.

@@ -194,7 +194,7 @@ It counts down by default. To change it:
 
 ### How do I open the full-screen counter?
 - **From your watch face:** add the **Step Counter** complication, then tap it.
-- **From the StepRings app:** on the Today screen, tap the rings or the **Steps** row.
+- **From the StepRings app:** on the Today screen, tap the **Step Counter** button at the top left, the rings, or the **Steps** row.
 
 It counts the same way as the complication:
 - **Countdown:** the steps left to your goal, or how far ahead you are.
@@ -203,14 +203,15 @@ It counts the same way as the complication:
 Opened from the app, it counts the way your Step Counter complication last did (Countdown until you've used one).
 
 ### How do I leave the counter?
-- Tap the back button (‹) at the top left, or press the Digital Crown.
-- Tapping the ring does nothing, so a stray tap while you walk can't close it.
+- **To the StepRings app:** tap the counter. The Step Counter button at the top left of Today brings you back.
+- **To the watch face:** press the Digital Crown, or flick your wrist.
 
 ### The count moves as I walk. Where does that come from?
 - While the full-screen counter is open, StepRings counts with your Watch's pedometer, so you don't wait for Apple Health.
 - It starts from the number the complication showed (or your Apple Health total, if that's higher) and never goes backwards.
 - When you close it, the complication continues from the number it reached.
-- The pedometer runs only while the counter is on screen.
+- Live counting runs only while the counter is on screen and the display is awake. With your wrist down it pauses, and it catches up with your whole day's steps as soon as you raise your wrist.
+- Complications take one pedometer reading each time they update.
 - It needs **Motion & Fitness** access:
   - StepRings asks the first time you open the counter.
   - Without it, the counter shows Apple Health's count instead.
