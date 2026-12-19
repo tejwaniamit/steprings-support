@@ -117,7 +117,7 @@ This restores the 10,000-step goal, the Rings design, ring order, visibility, th
 
 ### Where is my step history?
 - **On iPhone:** tap **History** on the home screen.
-- **On Apple Watch:** tap the chart button at the top of the Today screen.
+- **On Apple Watch:** scroll down from the Today screen, or turn the Digital Crown. Tap the range button at the top left (for example **Week**) to choose another range.
 
 Choose a range:
 - **Day:** steps by hour
@@ -133,6 +133,16 @@ Choose a range:
   - In **Day**, an active hour is one with at least 250 steps.
 - **On Apple Watch:** every value is printed beside its bar, newest first.
 
+### What are Four-Ring Days?
+- A **Four-Ring Day** is a day when you close all four rings: your step goal plus Move, Exercise and Stand from Apple Health.
+- On iPhone, Today shows a **Four-Ring Day** badge when it happens, once a day.
+- In History on iPhone, Week, Month and Year show each day as a ring that fills with its steps. A filled circle is a Four-Ring Day. Touch a day for its details.
+- The summary counts your Four-Ring Days and your Four-Ring streak.
+- Days without Activity data (for example, before you had an Apple Watch) can't be Four-Ring Days.
+
+### Can I see bars instead of rings?
+- Yes. In Week, Month or Year, choose **Bars** above the chart. StepRings remembers your choice.
+
 ### The Watch history is shorter than the iPhone's
 - Your Watch keeps only part of your Health history.
 - StepRings on your iPhone sends your Watch a year of daily totals.
@@ -147,17 +157,17 @@ Choose a range:
   - Home Screen: small, medium and large
   - Lock Screen: circular, rectangular and inline
 - **Step Counter:** counts down the steps left to your goal (then how far ahead you are), or counts up the steps you've taken.
-  - Home Screen: small and medium
+  - Home Screen: small (a ring with your steps left) and medium (adds your percentage, the Goal ETA and steps to close Move)
   - Lock Screen: circular, rectangular and inline
 
 **On Apple Watch** (watch face and Smart Stack):
 - **StepRings:** your rings (rectangular).
-- **Step Counter:** counts down or up (corner, circular, rectangular and inline). On faces with corner slots, such as Solar Graph and Wayfinder, it shows the count with a curved gauge.
+- **Step Counter:** counts down or up (corner, circular, rectangular and inline). The rectangular one adds a short Goal ETA and Move line, such as "10k ~3:40 PM · Move ~2.2k" (your own goal). On faces with corner slots, such as Solar Graph and Wayfinder, it shows the count with a curved gauge.
 
 ### How do I make the Step Counter count up?
 It counts down by default. To change it:
-- **On iPhone:** touch and hold the widget, tap **Edit Widget**, then set **Count** to **Count up**.
-- **On Apple Watch:** when you add the complication, choose **Step Counter: Count up**. To change one already on a face, touch and hold the face, tap **Edit**, and pick it again.
+- **On iPhone:** touch and hold the widget, tap **Edit Widget**, then set **Count** to **Count Up**.
+- **On Apple Watch:** when you add the complication, choose **Step Counter: Count Up**. To change one already on a face, touch and hold the face, tap **Edit**, and pick it again.
 
 ### How do I add a widget or complication?
 **On iPhone:**
@@ -194,16 +204,18 @@ It counts down by default. To change it:
 
 ### How do I open the full-screen counter?
 - **From your watch face:** add the **Step Counter** complication, then tap it.
-- **From the StepRings app:** on the Today screen, tap the **Step Counter** button at the top left, the rings, or the **Steps** row.
+- **From the StepRings app:** on the Today screen, tap the rings or the **Steps** row.
 
 It counts the same way as the complication:
 - **Countdown:** the steps left to your goal, or how far ahead you are.
-- **Count up:** the steps you've taken today.
+- **Count Up:** the steps you've taken today.
+
+The counter's title says which: **Countdown** or **Count Up**. Under the ring you see your goal ("10k step goal") and your Move, Exercise and Stand rings with today's values.
 
 Opened from the app, it counts the way your Step Counter complication last did (Countdown until you've used one).
 
 ### How do I leave the counter?
-- **To the StepRings app:** tap the counter. The Step Counter button at the top left of Today brings you back.
+- **To the StepRings app:** tap the counter. Tapping the rings on Today brings you back.
 - **To the watch face:** press the Digital Crown, or flick your wrist.
 
 ### The count moves as I walk. Where does that come from?
@@ -220,6 +232,22 @@ Opened from the app, it counts the way your Step Counter complication last did (
 - StepRings is reading your latest Apple Health total, so the counter starts from the right number.
 - This usually takes a moment.
 - If Health doesn't answer, the counter shows the pedometer's count instead.
+
+### What do "To go", the walking figure and the checkmark mean?
+- **To go:** the steps left to your goal. The walking figure moves while your steps are rising and stops when you stop.
+- **Goal met:** a checkmark, and how far past your goal you are (for example **+412**).
+- The round complication shows the same symbols.
+
+### How does the Goal ETA work?
+- **On the Watch counter and the iPhone app:** "10k at about 4:35 PM" (your own goal) is worked out from your last five minutes of walking. It appears after about a minute of steady walking and hides when you stop.
+- **In widgets and the rectangular complication:** the estimate uses **today's pace** (your steps since 6 AM). It appears after 8 AM once you have 1,000 steps.
+- It hides when your goal is met, or when the goal can't be reached today.
+
+### What does "About 2,200 steps closes Move" mean?
+- On iPhone and in widgets. (The Watch counter shows your Move ring instead.)
+- It estimates how many more steps would close your Move ring, from how much Move each step has given you today.
+- Move also counts activity that isn't walking, so it's always an estimate.
+- It appears once you have 1,000 steps. Once Move is closed, the iPhone shows **Move Goal Complete**.
 
 ### Does my Watch tap when I reach my goal?
 - **Yes.** It plays a short haptic when you reach your goal.
