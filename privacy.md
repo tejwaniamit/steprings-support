@@ -1,20 +1,21 @@
 # StepRings Privacy Policy
 
-**Effective date:** December 14, 2026
+**Effective date:** December 26, 2026
 
 StepRings shows your daily steps, and your Move, Exercise and Stand rings, on your iPhone and Apple Watch. This policy explains what happens to your information when you use it.
 
 ## In short
 
 - **We do not collect, store or sell your health data.** StepRings only reads it from Apple Health so it can show it to you.
-- Your data never leaves your devices. StepRings has no servers, no accounts, no analytics, no advertising and no third-party code.
-- We never share your data with anyone, because we never receive it.
+- Your health data never leaves your devices. StepRings has no servers, no accounts, no analytics, no advertising and no third-party code.
+- We never share your health data with anyone, because we never receive it.
+- The free trial and the unlock are handled by Apple. We never see your payment details.
 
 ## The health data StepRings reads
 
 With your permission, StepRings **reads** these from Apple Health:
 
-- your step count (today, and your daily totals for History);
+- your step count (today, including by the hour and over the last hour, and your daily totals for History);
 - your Activity summary: Move, Exercise and Stand, with their goals.
 
 StepRings **never writes** to Apple Health and never changes your Health data.
@@ -35,10 +36,20 @@ To show your widgets, complications and History without asking Apple Health ever
 - today's step total and Move, Exercise and Stand progress, and the highest step total shown today, so the count never goes backwards during the day;
 - on Apple Watch, one pedometer reading paired with your Apple Health total, used to keep the pedometer count in line with Apple Health;
 - your daily step totals (up to a year), which your iPhone passes to your Apple Watch for its History screen;
-- your settings, such as your goal, colors and design;
+- your settings, such as your goal, look, colors, design and buddy;
+- whether StepRings is unlocked, and when your free trial started;
 - a short log of recent updates, used only to diagnose problems on the device.
 
 This copy lives only on your devices. It is never sent to us or to anyone else. Your iPhone and Apple Watch exchange it directly with each other through Apple's Watch Connectivity. Deleting StepRings removes it.
+
+## Free trial and purchases
+
+The 7-day trial and Unlock StepRings are App Store purchases, handled by Apple under [Apple's Privacy Policy](https://www.apple.com/legal/privacy/).
+
+- StepRings asks the App Store on your iPhone whether you have the trial or the unlock, and which version of StepRings you first downloaded, so people who bought it earlier keep everything.
+- It keeps only the answer (unlocked or not, and when the trial started) on your iPhone and Apple Watch.
+- We never see your name, your Apple Account or your payment details. Apple gives us sales reports, which don't identify you.
+- No health data is part of a purchase.
 
 ## Siri
 
